@@ -1,6 +1,6 @@
 (function( $ ){
 
-  $.getJSON('/avatars.json')
+  $.getJSON('/movethewebforward/avatars.json')
     .success(function(avatars) {
       $.each(avatars, function(hashtag) {
         var avatarsElem = $(".task[data-hashtag=" + hashtag + "] .pledges");
@@ -14,11 +14,11 @@
 
   Modernizr.load([{
       test: window.JSON,
-      nope: '/js/libs/json2.min.js',
+      nope: '/movethewebforward/js/libs/json2.min.js',
       complete: function() {
       	$(".task")
       		.hashTask({
-      			message         : "http://movethewebforward.org",
+      			message         : "https://h5bp.org/movethewebforward/",
       			editTweetText   : "(edit this tweet as you wish. ♡)",
       			linkSelector    : function() { return this.find('.pledge') },
       			hashtag         : function() { return this.data('hashtag') || '#movethewebforward' },
@@ -68,7 +68,7 @@
       }
   }]);
 
-  (new Image()).src = '/css/img/beanie-webasaurs.gif'
+  (new Image()).src = '/movethewebforward/css/img/beanie-webasaurs.gif'
 
 		var $toc = $('#toc'),
 		  $inlinelinks = $('body div.col-a'),
